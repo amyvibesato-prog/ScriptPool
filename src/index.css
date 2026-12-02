@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-app: #f4f5f7;
+  --bg-header: #ffffff;
+  --bg-sidebar: #f8fafc;
+  --bg-sidebar-header: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f8fafc;
+  --bg-input: #f1f5f9;
+  --bg-hover: #e2e8f0;
+  --border-color: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-main: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --scrollbar-thumb: #cbd5e1;
+}
+
+html.dark, body.dark, .dark {
+  --bg-app: #121214;
+  --bg-header: #18181b;
+  --bg-sidebar: #18181b;
+  --bg-sidebar-header: #1b1b1e;
+  --bg-card: #18181b;
+  --bg-card-subtle: #202024;
+  --bg-input: #27272a;
+  --bg-hover: #27272a;
+  --border-color: #27272a;
+  --border-strong: #3f3f46;
+  --text-main: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --scrollbar-thumb: #3f3f46;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Custom minimal scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}

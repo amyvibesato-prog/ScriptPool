@@ -1,0 +1,8 @@
+{
+  "name": "Scriptpool",
+  "description": "Персональна бібліотека програм .exe та .py з підтримкою груп, інструкцій, галереї скріншотів та запуску у стилі CustomTkinter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
